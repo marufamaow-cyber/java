@@ -1,10 +1,17 @@
 # Java projects and practice
 
-## [TaskDesk](./TaskDesk)
+Four offline projects for Java 17 and later. Each folder includes source code, a test program, a Windows launcher and a short walkthrough.
 
-A Java Swing app for following up on customer requests. Search by customer, track due dates, change priorities and export a filtered queue to CSV.
+| Project | What to try | Interface |
+| --- | --- | --- |
+| [River Snake](./RiverSnake) | Collect fruit, steer through the river and beat your saved score. | Swing / Java2D |
+| [TaskDesk](./TaskDesk) | Track a customer request from opening to completion and export it. | Swing |
+| [SplitMate](./SplitMate) | Split shared expenses and see who owes whom, down to the last poisha. | Terminal |
+| [FolderLens](./FolderLens) | Find the ten largest files in a folder without moving anything. | Swing / terminal |
 
-[Run the application](./TaskDesk/README.md) · [Desktop interface](./TaskDesk/TaskDesk.java) · [Storage and validation](./TaskDesk/TicketBook.java) · [Tests](./TaskDesk/TicketBookTest.java)
+## Run a project
+
+Open its folder in IntelliJ IDEA and run the main class that matches the folder name. For example, open `RiverSnake` and run `RiverSnake.java`. The README in each folder also lists commands for compiling and testing with a JDK.
 
 ## Practice
 
