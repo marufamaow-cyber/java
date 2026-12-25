@@ -1,0 +1,9 @@
+*.class
+*.jar
+tickets.tsv
+tickets-*.tmp
+*.csv
+*.exe
+.idea/
+out/
+.DS_Store
