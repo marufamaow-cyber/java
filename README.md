@@ -17,4 +17,4 @@ Open its folder in IntelliJ IDEA and run the main class that matches the folder 
 
 The other folders contain coursework and programming exercises. Start with [Java basics](./javabasic.java) or explore [object-oriented programming](./javaoop).
 
-[Marufa Akter Maow](https://github.com/marufamaow-cyber) · [C and C++ projects](https://github.com/marufamaow-cyber/c-programing)
+[Marufa Akter Maow](https://github.com/marufamaow-cyber) · [Try the project demos](https://marufa-maow.rakibul-hasa-2673.chatgpt.site/#projects) · [C and C++ projects](https://github.com/marufamaow-cyber/c-programing)
